@@ -36,10 +36,6 @@ Git · GitHub · VS Code · Jupyter Notebook · OpenRouter · Gemini API
 
 AI-powered voice interaction system with conversational capabilities.
 
-**🛡️ ScamSense**
-
-Agentic AI-powered scam detection and prevention assistant.
-
 **🤖 Aaron AI Companion**
 
 Personalized desktop AI companion with conversational AI and memory.
