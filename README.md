@@ -69,7 +69,7 @@ Personalized desktop AI companion with conversational AI and memory.
 
 ### 🤝 Connect With Me
 
-[LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/kolachana-praneesh-618a05291/)) · [GitHub](https://github.com/PRANEESHKNK) · [Instagram](https://www.instagram.com/praneesh__knk/)
+[LinkedIn](https://www.linkedin.com/in/kolachana-praneesh-618a05291/) · [GitHub](https://github.com/PRANEESHKNK) · [Instagram](https://www.instagram.com/praneesh__knk/)
 
 ---
 
