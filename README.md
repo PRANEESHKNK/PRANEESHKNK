@@ -14,7 +14,7 @@ I enjoy working across Generative AI, Agentic AI, Data Analytics and software de
 
 **Programming Languages**
 
-Python · JavaScript · TypeScript · SQL
+Python · Java · SQL
 
 **AI & Machine Learning**
 
@@ -23,10 +23,6 @@ Generative AI · LLMs · RAG · Prompt Engineering · LangChain · LangGraph · 
 **Data Analytics & Engineering**
 
 Pandas · NumPy · Data Cleaning · EDA · Data Visualization · Apache Spark · Databricks
-
-**Web Development & Backend**
-
-React · FastAPI · REST APIs
 
 **Tools & Platforms**
 
@@ -50,10 +46,7 @@ Personalized desktop AI companion with conversational AI and memory.
 
 **🌱 Carbon Intensity Forecasting & Carbon-Aware Scheduling**
 
-- Built a Random Forest regressor on 38K+ carbon-intensity records using lag, time and renewable-share features.
-- Achieved R² of 0.96, MAE of 16.33 and RMSE of 37.72 on a chronological 80/20 hold-out.
-- Outperformed a last-value baseline (MAE: 27.0).
-- Cleaned 7M+ workload records and simulated carbon-aware vs. baseline scheduling across 10K tasks using Python.
+Developed a machine learning-based carbon intensity forecasting and carbon-aware workload scheduling system.
 
 ---
 
